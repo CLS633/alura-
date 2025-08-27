@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+:root {
+    --branco-principal: white;
+    --cinza-secundario: #C0C0C0;
+    --cor-botao: #167BF7;
+    --cor-de-fundo: #000C07;
+    --fonte-principal: "Inter", sans-serif;
+    --cinza-terciario: #F9F9F9;
+    --botao-efeito: #3cf2fa;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--branco-principal);
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.container__filho {
+    margin-left: 6em;
+}
+
+.container__titulo {
+    font-size: 28px;
+    text-align: center;
+
+}
+
+.container__imagem {
+    margin: 1em 0 2em 0;
+}
+
+.principal {
+    background-image: url(assets/Background.png);
+    background-repeat: no-repeat;
+    align-items: center;
+    text-align: center;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.container__botao {
+    background-color: var(--cor-botao);
+    border-radius: 5px;
+    padding: 1em;
+    color: var(--branco-principal);
+    text-decoration: none;
+    font-family: var(--fonte-principal);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 1em;
+}
+
+.container__botao:hover {
+    background-color: var(--botao-efeito);
+    color: var(--cinza-secundario);
+}
+
+.botao__secundario {
+    background-color: transparent;
+    border: 2px solid var(--branco-principal);
+}
+
+.container__aviso {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    color: var(--cinza-secundario);
+}
+
+.secundario {
+    background-color: var(--cor-de-fundo);
+    
+}
+
+.imagem__secundaria {
+       margin-left: 4.5em;
+}
+
+.secundario__subtitulo {
+    color: var(--cinza-terciario);
+    font-size: 36px;
+    font-family: var(--fonte-principal);
+   
+}
+
+.subtitulo {
+    margin-right: 50vh;
+
+}
+
+.secundario__propaganda {
+    color: var(--cinza-terciario);
+    font-family: var(--fonte-principal);
+    font-size: 11.5px;
+    font-weight: 350;
+     width: 500px;
+     
+}
+.secundario__textos {
+    margin-top: 45vh;
+}
+
+.terciario__textos {
+    margin-top: 15vh;
+    margin-left: 15vh;
+}
+
+
+.abas_alura_plus {
+  margin-top: -10vh;
+}
+
+ .link_secao_quatro {
+    display: inline-block;
+  
+ }
+
+.container_penultimo {
+height: 100vh;
+}
+
+ .penultima_caixa {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+   
+ }
+.rodape__lista {
+display: flex;
+list-style-type: none;
+gap: 5vh;
+text-align: center;
+justify-content: center;
+}
+.lista__link {
+text-decoration: none;
+}
+
+.rodape__texto {
+
+display: flex;
+margin: 2%;
+color: var(--cinza-secundario);
+}
+
+.ancora {
+text-decoration: none;
+color: var(--branco-principal);
+}
+.imagem_footer {
+display: flex;
+justify-content: center;
+text-align: center;
+margin: 2%;
+}
+
+
+ footer {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 1%;
+ }
+
+ .ancora:hover {
+ color: var(--cinza-secundario);
+ }
